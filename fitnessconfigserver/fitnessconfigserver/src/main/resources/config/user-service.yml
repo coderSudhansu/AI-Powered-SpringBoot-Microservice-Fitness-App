@@ -1,0 +1,19 @@
+server:
+  port: 8345
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/fitness-Micro-user
+    username: postgres
+    password: Susu@123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+eureka:
+  instance:
+    hostname: localhost
+
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
